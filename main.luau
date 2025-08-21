@@ -1,4 +1,4 @@
--- Blue Loader (refactored for sevi0306)
+-- Blue Loader (fixed for sevi0306 / BluZ)
 
 local Scripts = {
     {
@@ -17,9 +17,9 @@ local urls = {}
 -- Environment setup
 local _ENV = (getgenv or getrenv or getfenv)()
 
--- Base URLs
+-- Base URLs (fixed raw URL)
 urls.Owner = "https://raw.githubusercontent.com/sevi0306/"
-urls.Repository = urls.Owner .. "BluZ/refs/heads/main/"
+urls.Repository = urls.Owner .. "BluZ/main/"
 urls.Translator = urls.Repository .. "Translator/"
 urls.Utils = urls.Repository .. "Utils/"
 
